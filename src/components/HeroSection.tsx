@@ -67,7 +67,7 @@ export default function HeroSection() {
                             transition={{ duration: 0.6, delay: 0.38 }}
                             className="flex flex-col sm:flex-row gap-4 mb-14"
                         >
-                            <a href="#koleksiyonlar"
+                            <a href="/urun-medikal"
                                 className="group flex items-center justify-center gap-2 px-7 py-4 bg-brand-navy hover:bg-brand-navy-light text-white font-semibold rounded-full shadow-lg shadow-brand-navy/10 transition-all">
                                 Koleksiyonu Keşfet
                                 <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />

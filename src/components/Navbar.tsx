@@ -6,10 +6,10 @@ import { Menu, X, Download } from "lucide-react";
 import Image from "next/image";
 
 const navLinks = [
-    { label: "Felsefe", href: "#bilim" },
-    { label: "Teknoloji", href: "#bilim" },
-    { label: "Koleksiyonlar", href: "#koleksiyonlar" },
-    { label: "Kurumsal", href: "#iletisim" },
+    { label: "Felsefe", href: "/" },
+    { label: "Teknoloji", href: "/#bilim" },
+    { label: "Koleksiyonlar", href: "/urun-medikal" },
+    { label: "Kurumsal", href: "/#iletisim" },
 ];
 
 export default function Navbar() {

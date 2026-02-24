@@ -3,23 +3,23 @@ import Image from "next/image";
 
 const links: Record<string, { label: string; href: string }[]> = {
     Koleksiyonlar: [
-        { label: "Ortopedik Yastıklar", href: "#koleksiyonlar" },
-        { label: "Jel Serisi", href: "#koleksiyonlar" },
-        { label: "Destek Minderleri", href: "#koleksiyonlar" },
-        { label: "Anne & Bebek", href: "#koleksiyonlar" },
-        { label: "Tüm Katalog", href: "#iletisim" },
+        { label: "Ortopedik Yastıklar", href: "/urun-medikal" },
+        { label: "Jel Serisi", href: "/urun-medikal" },
+        { label: "Destek Minderleri", href: "/urun-medikal" },
+        { label: "Anne & Bebek", href: "/urun-medikal" },
+        { label: "Tüm Katalog", href: "/#iletisim" },
     ],
     Kurumsal: [
-        { label: "Hakkımızda", href: "#bilim" },
-        { label: "Kalite & Sertifikalar", href: "#bilim" },
-        { label: "B2B Tedarik", href: "#iletisim" },
-        { label: "Bayi Başvurusu", href: "#iletisim" },
+        { label: "Hakkımızda", href: "/" },
+        { label: "Kalite & Sertifikalar", href: "/#bilim" },
+        { label: "B2B Tedarik", href: "/#iletisim" },
+        { label: "Bayi Başvurusu", href: "/#iletisim" },
     ],
     Yardım: [
-        { label: "Doğru Yastık Seçimi", href: "#bilim" },
-        { label: "SSS", href: "#bilim" },
-        { label: "Kargo & Teslimat", href: "#iletisim" },
-        { label: "İade Koşulları", href: "#iletisim" },
+        { label: "Doğru Yastık Seçimi", href: "/#bilim" },
+        { label: "SSS", href: "/#bilim" },
+        { label: "Kargo & Teslimat", href: "/#iletisim" },
+        { label: "İade Koşulları", href: "/#iletisim" },
     ],
 };
 
